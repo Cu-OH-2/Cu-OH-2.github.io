@@ -1,0 +1,13 @@
+/* Insight already displays the readable name next to the URL slug. */
+.searchbox .searchbox-result-title-secondary {
+    display: none;
+}
+
+/* Keep the theme's hover background on the invisible notebook link. */
+.navbar-main .navbar-start a.navbar-item[href="/notes/"] {
+    color: transparent;
+}
+
+.navbar-main .navbar-start a.navbar-item[href="/notes/"]:not(:hover) {
+    background: transparent;
+}

@@ -1,0 +1,27 @@
+/* Icarus links the cover and title only on article lists. */
+.column-main > .card:has(> .card-image > a) {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+
+  > .article { flex: 1; min-width: 0; }
+  > .card-image { width: 24%; max-width: 11rem; margin-right: 1.5rem; }
+  > .card-image .image { padding-top: 68%; }
+  > .card-image img.fill { object-fit: cover; border-radius: 4px; }
+
+  @media (max-width: 600px) {
+    > .card-image { margin-right: 1rem; width: 21%; }
+    > .article { padding: 1rem; }
+  }
+}
+.column-main > .card > .article:has(> p.title > a) {
+  > .title {
+    font-size: 1.55rem;
+    line-height: 1.4;
+    margin-bottom: .6rem;
+  }
+  > .content { margin-bottom: .8rem; }
+  @media (max-width: 600px) {
+    > .title { font-size: 1.25rem !important; }
+  }
+}
