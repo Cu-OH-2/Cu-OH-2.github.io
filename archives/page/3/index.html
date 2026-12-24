@@ -32,412 +32,410 @@
   </script><link rel="stylesheet" href="/css/site.css"><link rel="stylesheet" href="/css/feed.css"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.0"></head><body class="is-2-column"><nav class="navbar navbar-main"><div class="container navbar-container"><div class="navbar-brand justify-content-center"><a class="navbar-item navbar-logo" href="/">502 Bad Gateway</a></div><div class="navbar-menu"><div class="navbar-start"><a class="navbar-item" href="/">首页</a><a class="navbar-item" href="/archives">归档</a><a class="navbar-item" href="/lab/">实验室</a><a class="navbar-item" href="/about">关于</a><a class="navbar-item" href="/notes/">随想</a></div><div class="navbar-end"><a class="navbar-item search" title="搜索" href="javascript:;"><i class="fas fa-search"></i></a></div></div></div></nav><section class="section"><div class="container"><div class="columns"><div class="column order-2 column-main is-8-tablet is-8-desktop is-8-widescreen"><!-- Hidden targets switch views without scrolling to the toolbar. -->
 <span hidden id="timeline"></span>
 <span hidden id="standings"></span>
-<div class="archive-views">
-    <nav class="card" aria-label="切换视图">
-        <a href="#timeline" title="时间线" aria-label="时间线">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h1m-1 7h1m-1 7h1M10 5h10M10 12h10M10 19h10"/></svg>
-        </a>
-        <a href="#standings" title="竞赛榜单" aria-label="竞赛榜单">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-9h6v9m0 0V4h6v16m0 0v-6h6v6M2 20h20"/></svg>
-        </a>
-    </nav>
-    <div class="card score-scroll" tabindex="0">
-        <table aria-label="年度发文榜单">
-            <colgroup>
-                <col class="rank"><col class="team"><col class="months"><col class="penalty"><col span="12">
-            </colgroup>
-            <thead>
-                <tr>
-                    <th title="月数优先，同分比罚时">Rank</th>
-                    <th title="年度归档">Team</th>
-                    <th colspan="2" title="发文月数 / 总罚时">Score</th>
+<nav class="card archive-switch" aria-label="切换视图">
+    <a href="#timeline" title="时间线" aria-label="时间线">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h1m-1 7h1m-1 7h1M10 5h10M10 12h10M10 19h10"/></svg>
+    </a>
+    <a href="#standings" title="竞赛榜单" aria-label="竞赛榜单">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-9h6v9m0 0V4h6v16m0 0v-6h6v6M2 20h20"/></svg>
+    </a>
+</nav>
+<div class="card score-scroll" tabindex="0">
+    <table aria-label="年度发文榜单">
+        <colgroup>
+            <col class="rank"><col class="team"><col class="months"><col class="penalty"><col span="12">
+        </colgroup>
+        <thead>
+            <tr>
+                <th title="月数优先，同分比罚时">Rank</th>
+                <th title="年度归档">Team</th>
+                <th colspan="2" title="发文月数 / 总罚时">Score</th>
+                
+                    <th scope="col" title="1 月 · 深绿为日期和最小">
+                        <span class="" style="background:#a3b58b">A</span>
+                    </th>
+                
+                    <th scope="col" title="2 月 · 深绿为日期和最小">
+                        <span class="" style="background:#a4d0ed">B</span>
+                    </th>
+                
+                    <th scope="col" title="3 月 · 深绿为日期和最小">
+                        <span class="" style="background:#f8df42">C</span>
+                    </th>
+                
+                    <th scope="col" title="4 月 · 深绿为日期和最小">
+                        <span class="" style="background:#efc2d4">D</span>
+                    </th>
+                
+                    <th scope="col" title="5 月 · 深绿为日期和最小">
+                        <span class="" style="background:#7fbd54">E</span>
+                    </th>
+                
+                    <th scope="col" title="6 月 · 深绿为日期和最小">
+                        <span class="dark" style="background:#4d585e">F</span>
+                    </th>
+                
+                    <th scope="col" title="7 月 · 深绿为日期和最小">
+                        <span class="" style="background:#ef9d34">G</span>
+                    </th>
+                
+                    <th scope="col" title="8 月 · 深绿为日期和最小">
+                        <span class="dark" style="background:#008c48">H</span>
+                    </th>
+                
+                    <th scope="col" title="9 月 · 深绿为日期和最小">
+                        <span class="dark" style="background:#58327c">I</span>
+                    </th>
+                
+                    <th scope="col" title="10 月 · 深绿为日期和最小">
+                        <span class="" style="background:#00aee1">J</span>
+                    </th>
+                
+                    <th scope="col" title="11 月 · 深绿为日期和最小">
+                        <span class="dark" style="background:#ce3439">K</span>
+                    </th>
+                
+                    <th scope="col" title="12 月 · 深绿为日期和最小">
+                        <span class="dark" style="background:#a788bf">L</span>
+                    </th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            
+                <tr data-year="2024">
+                    <td>
+                        
+                            <svg class="medal rank-1" viewBox="0 0 24 28" aria-hidden="true">
+                                <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
+                                <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
+                            </svg>1
+                    </td>
+                    <th scope="row"><a href="/archives/2024/">2024</a></th>
+                    <td title="发文月数"><b>7</b></td>
+                    <td title="全年发文日期之和">282</td>
                     
-                        <th scope="col" title="1 月 · 深绿为日期和最小">
-                            <span class="" style="background:#a3b58b">A</span>
-                        </th>
+                        <td>
+                            
+                        </td>
                     
-                        <th scope="col" title="2 月 · 深绿为日期和最小">
-                            <span class="" style="background:#a4d0ed">B</span>
-                        </th>
+                        <td>
+                            
+                        </td>
                     
-                        <th scope="col" title="3 月 · 深绿为日期和最小">
-                            <span class="" style="background:#f8df42">C</span>
-                        </th>
+                        <td>
+                            
+                        </td>
                     
-                        <th scope="col" title="4 月 · 深绿为日期和最小">
-                            <span class="" style="background:#efc2d4">D</span>
-                        </th>
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2024/04/"
+                                   title="2024 年 4 月 · 日期和 75" aria-label="2024 年 4 月 · 日期和 75，3 篇">
+                                    75<small>3 posts</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="5 月 · 深绿为日期和最小">
-                            <span class="" style="background:#7fbd54">E</span>
-                        </th>
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2024/05/"
+                                   title="2024 年 5 月 · 日期和 51" aria-label="2024 年 5 月 · 日期和 51，4 篇">
+                                    51<small>4 posts</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="6 月 · 深绿为日期和最小">
-                            <span class="dark" style="background:#4d585e">F</span>
-                        </th>
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2024/06/"
+                                   title="2024 年 6 月 · 日期和 23" aria-label="2024 年 6 月 · 日期和 23，3 篇">
+                                    23<small>3 posts</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="7 月 · 深绿为日期和最小">
-                            <span class="" style="background:#ef9d34">G</span>
-                        </th>
+                        <td>
+                            
+                        </td>
                     
-                        <th scope="col" title="8 月 · 深绿为日期和最小">
-                            <span class="dark" style="background:#008c48">H</span>
-                        </th>
+                        <td>
+                            
+                                <a class="solved"
+                                   href="/archives/2024/08/"
+                                   title="2024 年 8 月 · 日期和 67" aria-label="2024 年 8 月 · 日期和 67，5 篇">
+                                    67<small>5 posts</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="9 月 · 深绿为日期和最小">
-                            <span class="dark" style="background:#58327c">I</span>
-                        </th>
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2024/09/"
+                                   title="2024 年 9 月 · 日期和 10" aria-label="2024 年 9 月 · 日期和 10，2 篇">
+                                    10<small>2 posts</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="10 月 · 深绿为日期和最小">
-                            <span class="" style="background:#00aee1">J</span>
-                        </th>
+                        <td>
+                            
+                                <a class="solved"
+                                   href="/archives/2024/10/"
+                                   title="2024 年 10 月 · 日期和 31" aria-label="2024 年 10 月 · 日期和 31，1 篇">
+                                    31<small>1 post</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="11 月 · 深绿为日期和最小">
-                            <span class="dark" style="background:#ce3439">K</span>
-                        </th>
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2024/11/"
+                                   title="2024 年 11 月 · 日期和 25" aria-label="2024 年 11 月 · 日期和 25，1 篇">
+                                    25<small>1 post</small>
+                                </a>
+                            
+                        </td>
                     
-                        <th scope="col" title="12 月 · 深绿为日期和最小">
-                            <span class="dark" style="background:#a788bf">L</span>
-                        </th>
+                        <td>
+                            
+                        </td>
                     
                 </tr>
-            </thead>
-            <tbody>
-                
-                    <tr data-year="2024">
+            
+                <tr data-year="2023">
+                    <td>
+                        
+                            <svg class="medal rank-2" viewBox="0 0 24 28" aria-hidden="true">
+                                <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
+                                <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
+                            </svg>2
+                    </td>
+                    <th scope="row"><a href="/archives/2023/">2023</a></th>
+                    <td title="发文月数"><b>3</b></td>
+                    <td title="全年发文日期之和">53</td>
+                    
                         <td>
                             
-                                <svg class="medal rank-1" viewBox="0 0 24 28" aria-hidden="true">
-                                    <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
-                                    <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
-                                </svg>1
                         </td>
-                        <th scope="row"><a href="/archives/2024/">2024</a></th>
-                        <td title="发文月数"><b>7</b></td>
-                        <td title="全年发文日期之和">282</td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2024/04/"
-                                       title="2024 年 4 月 · 日期和 75" aria-label="2024 年 4 月 · 日期和 75，3 篇">
-                                        75<small>3 posts</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2024/05/"
-                                       title="2024 年 5 月 · 日期和 51" aria-label="2024 年 5 月 · 日期和 51，4 篇">
-                                        51<small>4 posts</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2024/06/"
-                                       title="2024 年 6 月 · 日期和 23" aria-label="2024 年 6 月 · 日期和 23，3 篇">
-                                        23<small>3 posts</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="solved"
-                                       href="/archives/2024/08/"
-                                       title="2024 年 8 月 · 日期和 67" aria-label="2024 年 8 月 · 日期和 67，5 篇">
-                                        67<small>5 posts</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2024/09/"
-                                       title="2024 年 9 月 · 日期和 10" aria-label="2024 年 9 月 · 日期和 10，2 篇">
-                                        10<small>2 posts</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="solved"
-                                       href="/archives/2024/10/"
-                                       title="2024 年 10 月 · 日期和 31" aria-label="2024 年 10 月 · 日期和 31，1 篇">
-                                        31<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2024/11/"
-                                       title="2024 年 11 月 · 日期和 25" aria-label="2024 年 11 月 · 日期和 25，1 篇">
-                                        25<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                    </tr>
-                
-                    <tr data-year="2023">
+                    
                         <td>
                             
-                                <svg class="medal rank-2" viewBox="0 0 24 28" aria-hidden="true">
-                                    <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
-                                    <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
-                                </svg>2
                         </td>
-                        <th scope="row"><a href="/archives/2023/">2023</a></th>
-                        <td title="发文月数"><b>3</b></td>
-                        <td title="全年发文日期之和">53</td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2023/03/"
-                                       title="2023 年 3 月 · 日期和 22" aria-label="2023 年 3 月 · 日期和 22，1 篇">
-                                        22<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="solved"
-                                       href="/archives/2023/08/"
-                                       title="2023 年 8 月 · 日期和 24" aria-label="2023 年 8 月 · 日期和 24，1 篇">
-                                        24<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2023/10/"
-                                       title="2023 年 10 月 · 日期和 7" aria-label="2023 年 10 月 · 日期和 7，1 篇">
-                                        7<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                    </tr>
-                
-                    <tr data-year="2025">
+                    
                         <td>
                             
-                                <svg class="medal rank-3" viewBox="0 0 24 28" aria-hidden="true">
-                                    <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
-                                    <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
-                                </svg>3
+                                <a class="best"
+                                   href="/archives/2023/03/"
+                                   title="2023 年 3 月 · 日期和 22" aria-label="2023 年 3 月 · 日期和 22，1 篇">
+                                    22<small>1 post</small>
+                                </a>
+                            
                         </td>
-                        <th scope="row"><a href="/archives/2025/">2025</a></th>
-                        <td title="发文月数"><b>3</b></td>
-                        <td title="全年发文日期之和">65</td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2025/08/"
-                                       title="2025 年 8 月 · 日期和 5" aria-label="2025 年 8 月 · 日期和 5，1 篇">
-                                        5<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="solved"
-                                       href="/archives/2025/09/"
-                                       title="2025 年 9 月 · 日期和 26" aria-label="2025 年 9 月 · 日期和 26，1 篇">
-                                        26<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                                    <a class="solved"
-                                       href="/archives/2025/10/"
-                                       title="2025 年 10 月 · 日期和 34" aria-label="2025 年 10 月 · 日期和 34，2 篇">
-                                        34<small>2 posts</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                    </tr>
-                
-                    <tr data-year="2026">
+                    
                         <td>
-                            4
+                            
                         </td>
-                        <th scope="row"><a href="/archives/2026/">2026</a></th>
-                        <td title="发文月数"><b>1</b></td>
-                        <td title="全年发文日期之和">17</td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                                <a class="solved"
+                                   href="/archives/2023/08/"
+                                   title="2023 年 8 月 · 日期和 24" aria-label="2023 年 8 月 · 日期和 24，1 篇">
+                                    24<small>1 post</small>
+                                </a>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2023/10/"
+                                   title="2023 年 10 月 · 日期和 7" aria-label="2023 年 10 月 · 日期和 7，1 篇">
+                                    7<small>1 post</small>
+                                </a>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                </tr>
+            
+                <tr data-year="2025">
+                    <td>
                         
-                            <td>
-                                
-                                    <a class="best"
-                                       href="/archives/2026/01/"
-                                       title="2026 年 1 月 · 日期和 17" aria-label="2026 年 1 月 · 日期和 17，1 篇">
-                                        17<small>1 post</small>
-                                    </a>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                            <td>
-                                
-                            </td>
-                        
-                    </tr>
-                
-            </tbody>
-        </table>
-    </div>
+                            <svg class="medal rank-3" viewBox="0 0 24 28" aria-hidden="true">
+                                <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
+                                <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
+                            </svg>3
+                    </td>
+                    <th scope="row"><a href="/archives/2025/">2025</a></th>
+                    <td title="发文月数"><b>3</b></td>
+                    <td title="全年发文日期之和">65</td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2025/08/"
+                                   title="2025 年 8 月 · 日期和 5" aria-label="2025 年 8 月 · 日期和 5，1 篇">
+                                    5<small>1 post</small>
+                                </a>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                                <a class="solved"
+                                   href="/archives/2025/09/"
+                                   title="2025 年 9 月 · 日期和 26" aria-label="2025 年 9 月 · 日期和 26，1 篇">
+                                    26<small>1 post</small>
+                                </a>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                                <a class="solved"
+                                   href="/archives/2025/10/"
+                                   title="2025 年 10 月 · 日期和 34" aria-label="2025 年 10 月 · 日期和 34，2 篇">
+                                    34<small>2 posts</small>
+                                </a>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                </tr>
+            
+                <tr data-year="2026">
+                    <td>
+                        4
+                    </td>
+                    <th scope="row"><a href="/archives/2026/">2026</a></th>
+                    <td title="发文月数"><b>1</b></td>
+                    <td title="全年发文日期之和">17</td>
+                    
+                        <td>
+                            
+                                <a class="best"
+                                   href="/archives/2026/01/"
+                                   title="2026 年 1 月 · 日期和 17" aria-label="2026 年 1 月 · 日期和 17，1 篇">
+                                    17<small>1 post</small>
+                                </a>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                        <td>
+                            
+                        </td>
+                    
+                </tr>
+            
+        </tbody>
+    </table>
 </div>
 <script>
-    document.querySelector('.archive-views tr[data-year="' + new Date().getFullYear() + '"]')
+    document.querySelector('.score-scroll tr[data-year="' + new Date().getFullYear() + '"]')
         ?.setAttribute('aria-current', 'date');
 </script>
 <div class="card"><div class="card-content"><h3 class="tag is-primary">2024</h3><div class="timeline"><article class="media"><div class="media-content"><p class="date"><time dateTime="2024-05-03T00:00:00.000Z">2024-05-03</time></p><p class="title"><a href="/post/%E6%99%BA%E8%83%BD%E6%8C%87%E9%92%88/">智能指针 学习笔记</a></p><p class="categories"><a href="/categories/%E5%AD%A6%E4%B9%A0/">学习</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2024-04-25T00:00:00.000Z">2024-04-25</time></p><p class="title"><a href="/post/2024.4%E5%88%B7%E9%A2%98%E7%AC%94%E8%AE%B0/">2024.4 刷题笔记</a></p><p class="categories"><a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2024-04-25T00:00:00.000Z">2024-04-25</time></p><p class="title"><a href="/post/Pr%C3%BCfer%E5%BA%8F%E5%88%97/">Prüfer 序列 简要总结</a></p><p class="categories"><a href="/categories/%E5%AD%A6%E4%B9%A0/">学习</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2024-04-25T00:00:00.000Z">2024-04-25</time></p><p class="title"><a href="/post/%E4%BA%8C%E5%88%86%E5%9B%BE%E5%8C%B9%E9%85%8D/">二分图匹配 简要总结</a></p><p class="categories"><a href="/categories/%E5%AD%A6%E4%B9%A0/">学习</a></p></div></article></div></div></div><div class="card"><div class="card-content"><h3 class="tag is-primary">2023</h3><div class="timeline"><article class="media"><div class="media-content"><p class="date"><time dateTime="2023-10-07T00:00:00.000Z">2023-10-07</time></p><p class="title"><a href="/post/2023%E6%9D%AD%E7%94%B5%E5%A4%9A%E6%A0%A1/">2023杭电多校 赛题总结</a></p><p class="categories"><a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2023-08-24T00:00:00.000Z">2023-08-24</time></p><p class="title"><a href="/post/2023%E7%89%9B%E5%AE%A2%E5%A4%9A%E6%A0%A1/">2023牛客暑期多校训练营 赛题总结</a></p><p class="categories"><a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a></p></div></article><article class="media"><div class="media-content"><p class="date"><time dateTime="2023-03-22T00:00:00.000Z">2023-03-22</time></p><p class="title"><a href="/post/STL%E6%BA%90%E7%A0%81%E5%89%96%E6%9E%90/">《STL源码剖析》读书笔记</a></p><p class="categories"><a href="/categories/%E5%AD%A6%E4%B9%A0/">学习</a></p></div></article></div></div></div><nav class="pagination" role="navigation" aria-label="pagination"><div class="pagination-previous"><a href="/archives/page/2/">上一页</a></div><div class="pagination-next is-invisible is-hidden-mobile"><a href="/archives/page/4/">下一页</a></div><ul class="pagination-list is-hidden-mobile"><li><a class="pagination-link" href="/archives/">1</a></li><li><a class="pagination-link" href="/archives/page/2/">2</a></li><li><a class="pagination-link is-current" href="/archives/page/3/">3</a></li></ul></nav></div><div class="column column-left is-4-tablet is-4-desktop is-4-widescreen  order-1"><div class="card widget" data-type="profile"><div class="card-content"><nav class="level"><div class="level-item has-text-centered flex-shrink-1"><div><figure class="image is-128x128 mx-auto mb-2"><img class="avatar is-rounded" src="https://avatars.githubusercontent.com/u/104898033" alt="Cu_OH_2"></figure><p class="title is-size-4 is-block" style="line-height:inherit;">Cu_OH_2</p><p class="is-size-6 is-flex justify-content-center"><i class="fas fa-map-marker-alt mr-1"></i><span>浙江</span></p></div></div></nav><nav class="level is-mobile"><div class="level-item has-text-centered is-marginless"><div><p class="heading">文章</p><a href="/archives/"><p class="title">27</p></a></div></div><div class="level-item has-text-centered is-marginless"><div><p class="heading">分类</p><a href="/categories/"><p class="title">4</p></a></div></div><div class="level-item has-text-centered is-marginless"><div><p class="heading">标签</p><a href="/tags/"><p class="title">6</p></a></div></div></nav><div class="level"><a class="level-item button is-primary is-rounded" href="https://github.com/Cu-OH-2" target="_blank" rel="me noopener">关注我</a></div><div class="level is-mobile is-multiline"><a class="level-item button is-transparent is-marginless" target="_blank" rel="me noopener" title="洛谷" href="https://www.luogu.com.cn/user/545900"><i class="fas fa-seedling"></i></a><a class="level-item button is-transparent is-marginless" target="_blank" rel="me noopener" title="Codeforces" href="https://codeforces.com/profile/Cu_OH_2"><i class="fas fa-sun"></i></a><a class="level-item button is-transparent is-marginless" target="_blank" rel="me noopener" title="牛客竞赛" href="https://ac.nowcoder.com/acm/contest/profile/562512097"><i class="fas fa-leaf"></i></a><a class="level-item button is-transparent is-marginless" target="_blank" rel="me noopener" title="Leetcode" href="https://leetcode.cn/u/cu-oh-2/"><i class="fas fa-snowflake"></i></a></div></div></div><!--!--><div class="card widget" data-type="links"><div class="card-content"><div class="menu"><h3 class="menu-label">链接</h3><ul class="menu-list"><li><a class="level is-mobile" href="../../pdf/Floyd算法与动态规划.pdf" target="_blank" rel="noopener"><span class="level-left"><span class="level-item">Floyd算法与动态规划</span></span></a></li><li><a class="level is-mobile" href="../../pdf/STL容器与算法应用.pdf" target="_blank" rel="noopener"><span class="level-left"><span class="level-item">STL容器与算法应用</span></span></a></li></ul></div></div></div><div class="card widget" data-type="categories"><div class="card-content"><div class="menu"><h3 class="menu-label">分类</h3><ul class="menu-list"><li><a class="level is-mobile" href="/categories/%E5%88%B7%E9%A2%98/"><span class="level-start"><span class="level-item">刷题</span></span><span class="level-end"><span class="level-item tag">8</span></span></a></li><li><a class="level is-mobile" href="/categories/%E5%AD%A6%E4%B9%A0/"><span class="level-start"><span class="level-item">学习</span></span><span class="level-end"><span class="level-item tag">15</span></span></a></li><li><a class="level is-mobile" href="/categories/%E5%AE%9E%E8%B7%B5/"><span class="level-start"><span class="level-item">实践</span></span><span class="level-end"><span class="level-item tag">3</span></span></a></li><li><a class="level is-mobile" href="/categories/%E6%83%B3%E6%B3%95/"><span class="level-start"><span class="level-item">想法</span></span><span class="level-end"><span class="level-item tag">1</span></span></a></li></ul></div></div></div><div class="card widget" data-type="tags"><div class="card-content"><div class="menu"><h3 class="menu-label">标签</h3><div class="field is-grouped is-grouped-multiline"><div class="control"><a class="tags has-addons" href="/tags/C/"><span class="tag">C++</span><span class="tag">4</span></a></div><div class="control"><a class="tags has-addons" href="/tags/Python/"><span class="tag">Python</span><span class="tag">1</span></a></div><div class="control"><a class="tags has-addons" href="/tags/%E5%B7%A5%E5%85%B7/"><span class="tag">工具</span><span class="tag">6</span></a></div><div class="control"><a class="tags has-addons" href="/tags/%E6%95%B0%E5%AD%A6/"><span class="tag">数学</span><span class="tag">5</span></a></div><div class="control"><a class="tags has-addons" href="/tags/%E7%AE%97%E6%B3%95%E7%AB%9E%E8%B5%9B/"><span class="tag">算法竞赛</span><span class="tag">13</span></a></div><div class="control"><a class="tags has-addons" href="/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/"><span class="tag">计算机基础</span><span class="tag">2</span></a></div></div></div></div></div></div><!--!--></div></div></section><footer class="footer"><div class="container"><div class="level"><div class="level-start"><a class="footer-logo is-block mb-2" href="/">502 Bad Gateway</a><p class="is-size-7"><span>&copy; 2026 Cu_OH_2</span>  Powered by <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a> &amp; <a href="https://github.com/ppoffice/hexo-theme-icarus" target="_blank" rel="noopener">Icarus</a></p></div><div class="level-end"></div></div></div></footer><script src="https://cdnjs.loli.net/ajax/libs/jquery/3.3.1/jquery.min.js"></script><script src="https://cdnjs.loli.net/ajax/libs/moment.js/2.22.2/moment-with-locales.min.js"></script><script src="https://cdnjs.loli.net/ajax/libs/clipboard.js/2.0.4/clipboard.min.js" defer></script><script>moment.locale("zh-cn");</script><script>var IcarusThemeSettings = {
