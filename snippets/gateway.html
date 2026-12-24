@@ -1,0 +1,76 @@
+<style>
+  #gateway {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483647;
+    padding: 0 8px;
+    background: white;
+    color: black;
+    text-align: center;
+    font: 16px/normal "Times New Roman", serif;
+    touch-action: none;
+    user-select: none;
+  }
+  #gateway strong {
+    display: block;
+    margin: .67em 0;
+    font: bold 2em/normal "Times New Roman", serif;
+  }
+  #gateway hr {
+    height: 0;
+    margin: .5em auto;
+    border: 1px inset;
+  }
+  #gateway span { position: relative; }
+  #gateway .editing::after {
+    content: "";
+    position: absolute;
+    left: 100%;
+    top: .08em;
+    height: 1em;
+    border-left: 2px solid;
+    animation: caret-blink .84s steps(2, jump-none) infinite;
+  }
+  @keyframes caret-blink { to { opacity: 0; } }
+  html:has(#gateway) { overflow: hidden; }
+</style>
+<script>
+(async () => {
+  if (!['/', '/index.html'].includes(location.pathname) || location.hash) return;
+  try {
+    if (sessionStorage.getItem('gateway-seen')) return;
+    sessionStorage.setItem('gateway-seen', '1');
+  } catch {
+    // Skip the intro when storage is blocked so it won't repeat on every visit.
+    return;
+  }
+  const screen = document.createElement('div');
+  screen.id = 'gateway';
+  screen.setAttribute('aria-hidden', 'true');
+  screen.innerHTML = '<strong>502 <span>Bad</span> Gateway</strong><hr>nginx';
+  const word = screen.querySelector('span');
+  const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+  const dismiss = () => screen.remove();
+  window.addEventListener('pagehide', dismiss, { once: true });
+  document.body.append(screen);
+  const fallback = setTimeout(dismiss, 7000);
+  try {
+    await new Promise(requestAnimationFrame);
+    await delay(2000);
+    word.className = 'editing';
+    for (const [wait, text] of [[340, 'Ba'], [95, 'B'], [90, ''], [240, 'G'],
+      [155, 'Go'], [105, 'Goo'], [135, 'Good']]) {
+      await delay(wait);
+      word.textContent = text;
+    }
+    await delay(350);
+    word.className = '';
+    await screen.animate({ opacity: [1, 0] },
+      { duration: 450, easing: 'ease-in-out', fill: 'forwards' }).finished;
+  } finally {
+    clearTimeout(fallback);
+    window.removeEventListener('pagehide', dismiss);
+    dismiss();
+  }
+})();
+</script>

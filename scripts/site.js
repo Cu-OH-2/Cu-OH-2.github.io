@@ -11,6 +11,7 @@ function stylesheet(name) {
 
 injector.register('head_end', stylesheet('site'));
 injector.register('head_end', stylesheet('feed'));
+injector.register('body_begin', readFileSync(join(snippets, 'gateway.html'), 'utf8'), 'home');
 
 // Icarus registers Insight during initialization. Filter its input only.
 hexo.once('generateBefore', () => {
