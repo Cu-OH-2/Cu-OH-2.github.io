@@ -115,7 +115,9 @@ navbar:
   menu:
     首页: /
     归档: /archives
+    实验室: /lab/
     关于: /about
+    随想: /notes/
   # 要显示在导航栏右侧的链接
   links:
 
