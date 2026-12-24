@@ -1,0 +1,71 @@
+<style>
+    #judge {
+        position: absolute;
+        transform: translateY(-50%);
+        pointer-events: none;
+        white-space: nowrap;
+        padding: .32em .65em;
+        border-radius: 4px;
+        background: #f1f2f4;
+        color: #606977;
+        font: 14px/1.35 Arial, sans-serif;
+        font-variant-numeric: tabular-nums;
+    }
+    #judge strong { color: inherit; }
+    #judge.running { background: #eaf2ff; color: #245cb0; }
+    #judge.accepted { background: #e3f6e7; color: #117637; }
+    #judge.compact { font-size: 12px; }
+    #judge:not(.accepted) small,
+    #judge.compact.tight small { display: none; }
+</style>
+<script>
+(async () => {
+    const article = document.querySelector('.column-main article.article');
+    const title = article?.querySelector('h1.title');
+    const meta = article?.querySelector('.article-meta');
+    if (!title || !meta) return;
+
+    const badge = document.createElement('span');
+    badge.id = 'judge';
+    badge.setAttribute('role', 'status');
+    const verdict = document.createElement('strong');
+    const timing = document.createElement('small');
+    badge.append(verdict, timing);
+    article.append(badge);
+
+    // Reserve space for the final verdict so the badge stays on the same line.
+    const range = document.createRange();
+    range.selectNodeContents(title);
+    function place() {
+        const available = title.getBoundingClientRect().right - range.getBoundingClientRect().right;
+        const compact = available < 190;
+        const anchor = compact ? meta : title;
+        badge.classList.toggle('compact', compact);
+        badge.classList.toggle('tight', compact && meta.clientWidth - meta.firstElementChild.offsetWidth < 145);
+        badge.style.top = (anchor.offsetTop + anchor.offsetHeight / 2) + 'px';
+        badge.style.right = (badge.offsetParent.clientWidth - anchor.offsetLeft - anchor.offsetWidth) + 'px';
+    }
+    const observer = new ResizeObserver(place);
+    observer.observe(title);
+    observer.observe(article);
+
+    // Keep the measured page time independent of the simulated verdicts.
+    window.addEventListener('load', event => {
+        timing.textContent = ' · ' + Math.round(event.timeStamp) + ' ms';
+    }, { once: true });
+
+    const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+    verdict.textContent = 'Compiling';
+    await delay(650);
+    badge.classList.add('running');
+    verdict.textContent = 'Running on test 1';
+    await delay(650);
+
+    // Pace can continue animating after the browser's load event.
+    if (window.Pace?.running) {
+        await new Promise(resolve => window.Pace.once('hide', resolve));
+    }
+    badge.classList.replace('running', 'accepted');
+    verdict.textContent = 'Accepted';
+})();
+</script>
