@@ -1,0 +1,83 @@
+#standings:not(:target) + .archive-views > :not(nav),
+#standings:target + .archive-views ~ * { display: none; }
+.archive-views nav.card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: .95rem;
+  overflow: hidden;
+}
+.archive-views nav a {
+  display: grid;
+  place-items: center;
+  height: 38px;
+  color: #526073;
+  transition: background-color .15s, color .15s;
+}
+.archive-views nav svg { width: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.archive-views nav a:hover { background: #edf3fb; }
+.archive-views nav a:focus-visible { outline-offset: -3px; }
+#standings:not(:target) + .archive-views nav a:first-child,
+#standings:target + .archive-views nav a:last-child {
+  background: #3273dc;
+  color: white;
+}
+
+.archive-views .score-scroll { overflow-x: auto; padding: 10px 6px; }
+.archive-views table {
+  width: 100%;
+  min-width: 616px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font: 13px/1.2 Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: black;
+}
+.archive-views col.rank { width: 48px; }
+.archive-views col.team { width: 54px; }
+.archive-views col.months { width: 22px; }
+.archive-views col.penalty { width: 36px; }
+.column-main .archive-views table :is(td,th) { text-align: center; }
+.archive-views :is(td,th) {
+  padding: 0 3px;
+  color: black;
+  vertical-align: middle;
+  border-right: 1px solid silver;
+  white-space: nowrap;
+}
+.archive-views thead th {
+  font-size: 11px;
+  text-transform: uppercase;
+  height: 41px;
+  border-bottom: 2px solid black;
+  cursor: help;
+}
+.archive-views thead span {
+  display: block;
+  margin: auto;
+  width: 30px;
+  font: bold 16px/26px Arial, sans-serif;
+  border: 1px solid #0004;
+  border-radius: 6px;
+}
+.archive-views thead span.dark { color: white; }
+.archive-views tbody tr { border-bottom: 1px solid black; }
+.archive-views tbody tr:hover { background: #f1f3f5; }
+.archive-views tbody tr[aria-current="date"] { background: #ffff99; }
+.archive-views tbody td:first-child { padding-right: 8px; text-align: right; }
+.archive-views .medal { width: 18px; margin-right: 5px; vertical-align: middle; }
+.archive-views .rank-1 { fill: #fac400; }
+.archive-views .rank-2 { fill: #b0b0b0; }
+.archive-views .rank-3 { fill: #c98246; }
+.archive-views tbody th { text-align: center; }
+.archive-views tbody th a { color: black; }
+.archive-views tbody th a:hover { text-decoration: underline; }
+.archive-views tbody td:nth-child(3) { border: none; }
+.archive-views tbody td:nth-child(n+5) { padding: 2px 1px; border-right: none; }
+.archive-views td a { display: block; padding: 4px 0; background: #60e760; color: black; font: 16px/20px Arial, sans-serif; }
+.archive-views td small { display: block; font-size: 10.5px; line-height: 16px; }
+.archive-views td a.best { background: #1daa1d; }
+.archive-views td a:hover { filter: brightness(.93); }
+@media (max-width: 768px) {
+  .archive-views tr > :nth-child(2) { position: sticky; left: 0; background: white; }
+  .archive-views tr[aria-current="date"] th { background: inherit; }
+}
