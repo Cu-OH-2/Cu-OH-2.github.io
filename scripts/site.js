@@ -18,7 +18,6 @@ function stylesheet(name) {
 
 injector.register('head_end', stylesheet('site'));
 injector.register('head_end', stylesheet('feed'));
-injector.register('head_end', stylesheet('standings'), 'archive');
 injector.register('body_begin', readFileSync(join(snippets, 'gateway.html'), 'utf8'), 'home');
 injector.register('body_end', readFileSync(join(snippets, 'judge.html'), 'utf8'), 'post');
 
@@ -38,6 +37,10 @@ filter.register('_after_html_render', (html, { page, site }) => {
         return html.replace('</head>', '<meta name="robots" content="noindex"></head>');
     }
     if (!page.archive || page.year) return html;
+
+    // Ship the view switch and its layout together, even across cached deployments.
+    const styles = readFileSync(join(hexo.source_dir, 'css', 'standings.css'), 'utf8');
+    html = html.replace('</head>', () => `<style id="standings-style">${styles}</style></head>`);
 
     // Insert before Icarus's timeline, leaving year and month archives alone.
     const mainColumn = /<div class="[^"]*\bcolumn-main\b[^"]*">/;

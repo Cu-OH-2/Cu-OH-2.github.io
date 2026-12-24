@@ -3,10 +3,10 @@
 <span hidden id="standings"></span>
 <nav class="card archive-switch" aria-label="切换视图">
     <a href="#timeline" title="时间线" aria-label="时间线">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h1m-1 7h1m-1 7h1M10 5h10M10 12h10M10 19h10"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h1m-1 7h1m-1 7h1M10 5h10M10 12h10M10 19h10"/></svg>
     </a>
     <a href="#standings" title="竞赛榜单" aria-label="竞赛榜单">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-9h6v9m0 0V4h6v16m0 0v-6h6v6M2 20h20"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-9h6v9m0 0V4h6v16m0 0v-6h6v6M2 20h20"/></svg>
     </a>
 </nav>
 <div class="card score-scroll" tabindex="0">
@@ -31,7 +31,7 @@
                 <tr data-year="<%= year %>">
                     <td>
                         <% if (rank <= 3) { %>
-                            <svg class="medal rank-<%= rank %>" viewBox="0 0 24 28" aria-hidden="true">
+                            <svg class="medal rank-<%= rank %>" width="18" height="21" viewBox="0 0 24 28" aria-hidden="true">
                                 <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
                                 <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
                             </svg><% } %><%= rank %>
