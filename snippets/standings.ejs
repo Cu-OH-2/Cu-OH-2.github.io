@@ -1,66 +1,64 @@
 <!-- Hidden targets switch views without scrolling to the toolbar. -->
 <span hidden id="timeline"></span>
 <span hidden id="standings"></span>
-<div class="archive-views">
-    <nav class="card" aria-label="切换视图">
-        <a href="#timeline" title="时间线" aria-label="时间线">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h1m-1 7h1m-1 7h1M10 5h10M10 12h10M10 19h10"/></svg>
-        </a>
-        <a href="#standings" title="竞赛榜单" aria-label="竞赛榜单">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-9h6v9m0 0V4h6v16m0 0v-6h6v6M2 20h20"/></svg>
-        </a>
-    </nav>
-    <div class="card score-scroll" tabindex="0">
-        <table aria-label="年度发文榜单">
-            <colgroup>
-                <col class="rank"><col class="team"><col class="months"><col class="penalty"><col span="12">
-            </colgroup>
-            <thead>
-                <tr>
-                    <th title="月数优先，同分比罚时">Rank</th>
-                    <th title="年度归档">Team</th>
-                    <th colspan="2" title="发文月数 / 总罚时">Score</th>
-                    <% problems.forEach(({ color, letter, dark }, index) => { %>
-                        <th scope="col" title="<%= index + 1 %> 月 · 深绿为日期和最小">
-                            <span class="<%= dark ? 'dark' : '' %>" style="background:#<%= color %>"><%= letter %></span>
-                        </th>
+<nav class="card archive-switch" aria-label="切换视图">
+    <a href="#timeline" title="时间线" aria-label="时间线">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h1m-1 7h1m-1 7h1M10 5h10M10 12h10M10 19h10"/></svg>
+    </a>
+    <a href="#standings" title="竞赛榜单" aria-label="竞赛榜单">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20v-9h6v9m0 0V4h6v16m0 0v-6h6v6M2 20h20"/></svg>
+    </a>
+</nav>
+<div class="card score-scroll" tabindex="0">
+    <table aria-label="年度发文榜单">
+        <colgroup>
+            <col class="rank"><col class="team"><col class="months"><col class="penalty"><col span="12">
+        </colgroup>
+        <thead>
+            <tr>
+                <th title="月数优先，同分比罚时">Rank</th>
+                <th title="年度归档">Team</th>
+                <th colspan="2" title="发文月数 / 总罚时">Score</th>
+                <% problems.forEach(({ color, letter, dark }, index) => { %>
+                    <th scope="col" title="<%= index + 1 %> 月 · 深绿为日期和最小">
+                        <span class="<%= dark ? 'dark' : '' %>" style="background:#<%= color %>"><%= letter %></span>
+                    </th>
+                <% }); %>
+            </tr>
+        </thead>
+        <tbody>
+            <% teams.forEach(({ year, rank, solved, penalty, months }) => { %>
+                <tr data-year="<%= year %>">
+                    <td>
+                        <% if (rank <= 3) { %>
+                            <svg class="medal rank-<%= rank %>" viewBox="0 0 24 28" aria-hidden="true">
+                                <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
+                                <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
+                            </svg><% } %><%= rank %>
+                    </td>
+                    <th scope="row"><a href="<%= archiveRoot %><%= year %>/"><%= year %></a></th>
+                    <td title="发文月数"><b><%= solved %></b></td>
+                    <td title="全年发文日期之和"><%= penalty %></td>
+                    <% months.forEach((cell, index) => { %>
+                        <td>
+                            <% if (cell) {
+                                const month = index + 1;
+                                const label = `${year} 年 ${month} 月 · 日期和 ${cell.daySum}`;
+                            %>
+                                <a class="<%= cell.best ? 'best' : 'solved' %>"
+                                   href="<%= archiveRoot %><%= year %>/<%= String(month).padStart(2, '0') %>/"
+                                   title="<%= label %>" aria-label="<%= label %>，<%= cell.count %> 篇">
+                                    <%= cell.daySum %><small><%= cell.count %> <%= cell.count === 1 ? 'post' : 'posts' %></small>
+                                </a>
+                            <% } %>
+                        </td>
                     <% }); %>
                 </tr>
-            </thead>
-            <tbody>
-                <% teams.forEach(({ year, rank, solved, penalty, months }) => { %>
-                    <tr data-year="<%= year %>">
-                        <td>
-                            <% if (rank <= 3) { %>
-                                <svg class="medal rank-<%= rank %>" viewBox="0 0 24 28" aria-hidden="true">
-                                    <path d="M1 0h8l4 7-6 4zM15 0h8l-6 11-6-4z"/><circle cx="12" cy="17" r="10"/>
-                                    <path fill="white" d="m12 10 2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z"/>
-                                </svg><% } %><%= rank %>
-                        </td>
-                        <th scope="row"><a href="<%= archiveRoot %><%= year %>/"><%= year %></a></th>
-                        <td title="发文月数"><b><%= solved %></b></td>
-                        <td title="全年发文日期之和"><%= penalty %></td>
-                        <% months.forEach((cell, index) => { %>
-                            <td>
-                                <% if (cell) {
-                                    const month = index + 1;
-                                    const label = `${year} 年 ${month} 月 · 日期和 ${cell.daySum}`;
-                                %>
-                                    <a class="<%= cell.best ? 'best' : 'solved' %>"
-                                       href="<%= archiveRoot %><%= year %>/<%= String(month).padStart(2, '0') %>/"
-                                       title="<%= label %>" aria-label="<%= label %>，<%= cell.count %> 篇">
-                                        <%= cell.daySum %><small><%= cell.count %> <%= cell.count === 1 ? 'post' : 'posts' %></small>
-                                    </a>
-                                <% } %>
-                            </td>
-                        <% }); %>
-                    </tr>
-                <% }); %>
-            </tbody>
-        </table>
-    </div>
+            <% }); %>
+        </tbody>
+    </table>
 </div>
 <script>
-    document.querySelector('.archive-views tr[data-year="' + new Date().getFullYear() + '"]')
+    document.querySelector('.score-scroll tr[data-year="' + new Date().getFullYear() + '"]')
         ?.setAttribute('aria-current', 'date');
 </script>
