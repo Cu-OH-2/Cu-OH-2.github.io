@@ -1,0 +1,4 @@
+/* Insight already displays the readable name next to the URL slug. */
+.searchbox .searchbox-result-title-secondary {
+    display: none;
+}

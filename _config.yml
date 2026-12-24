@@ -29,6 +29,8 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+  # Keep stylesheets out of Hexo's pages and the Insight search index.
+  - "css/**/*.css"
 
 # Writing
 new_post_name: :title.md # File name of new posts

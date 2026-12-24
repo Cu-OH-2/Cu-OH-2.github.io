@@ -115,8 +115,6 @@ navbar:
   menu:
     首页: /
     归档: /archives
-    分类: /categories
-    标签: /tags
     关于: /about
   # 要显示在导航栏右侧的链接
   links:
@@ -165,17 +163,17 @@ search:
 
 # 评论配置
 # https://ppoffice.github.io/hexo-theme-icarus/categories/Plugins/Comment/
-comment:
-  - type:
+# comment:
+#   type: ...
 
 # 捐赠配置
 # https://ppoffice.github.io/hexo-theme-icarus/categories/Plugins/Donation/
-donates:
+donates: []
 
 # 分享配置
 # https://ppoffice.github.io/hexo-theme-icarus/categories/Plugins/Share/
-share:
-  type:
+# share:
+#   type: ...
 
 # 侧栏配置
 # 请注意，侧边栏只有在至少有一个小部件时才可见
@@ -243,12 +241,6 @@ widgets:
   # 分类
   - position: left
     type: categories
-  # 最新文章
-  - position: left
-    type: recent_posts
-  # 归档
-  - position: left
-    type: archives
   # 标签
   - position: left
     type: tags
@@ -287,7 +279,7 @@ plugins:
     tracking_id:
   # 提醒用户使用 cookie
   # https://www.osano.com/cookieconsent/
-  cookie_consent:
+  # cookie_consent:
     ## The compliance type. Can be "info", "opt-in", or "opt-out"
     # type: info
     ## Theme of the popup. Can be "block", "edgeless", or "classic"
