@@ -240,6 +240,7 @@ widgets:
     links:
       Floyd算法与动态规划: ../../pdf/Floyd算法与动态规划.pdf
       STL容器与算法应用: ../../pdf/STL容器与算法应用.pdf
+      算法竞赛个人模板: ../../pdf/算法竞赛个人模板.pdf
   # 分类
   - position: left
     type: categories
